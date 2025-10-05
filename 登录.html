@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登录</title>
+    <style>
+            body {
+                background-color: wheat;
+            }
+            img {
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+            }
+            h1 {
+                padding: 0px;
+                font-size: 100px;
+                text-align: center;
+                color: white;
+                background-color: rgb(160, 201, 242);
+                border-style: dashed;
+                border-color: rgb(15, 23, 170);
+                border-radius: 10px;
+            }
+            div {
+                padding: 0px;
+                line-height: 50px;
+                background-color: rgb(160, 201, 242);
+                text-align: center;
+                color:rgba(69, 69, 69, 0.836);
+                border-style: dashed;
+                border-color: rgb(15, 23, 170);
+                border-radius: 10px;
+                position: relative;
+            }
+            table {
+                border-style: solid;
+                border-color: rgb(238, 238, 121);
+                border-collapse: collapse;
+                border-spacing: 100px 30px;
+            }   
+            input[type = "submit"] {
+                color:rgba(255,255,255);
+                background-color: #4bb6f4;
+                width: 50px;
+                line-height: 20px;
+                border-radius: 5px;
+
+            }
+            input[type = "text"] {
+                width: 250px;
+                line-height: 20px;
+                border-radius: 5px;
+            }
+            input[type = "password"] {
+                width: 250px;
+                line-height: 20px;
+                border-radius: 5px;
+            }
+            input[select] {
+                width: 50px;
+                height: 20px;
+            }
+            a:link {
+                color: blue;
+            }
+            a:visited {
+                color: green;
+            }
+            a:hover {
+                color: rgb(15, 23, 170);
+            }
+            a:active {
+                color: yellow;
+            }
+    </style>
+</head>
+<body>
+    <h1>
+        登&nbsp;&nbsp;&nbsp;&nbsp;录
+    </h1>
+    <div>    
+        <table>
+            <form action = "javascript:alert('登录成功，即将跳转界面')">
+                账号：<input type = "text" placeholder = "请输入账号" name = "account" required><br>
+                密码：<input type = "password" placeholder = "请输入密码" name = "password" required><br>
+                <label for = "agree"><a href = "javascript:alert('免责声明：如有因第三方造成的任何财产损失，本网站既不负责---by:ljx')">我已同意相关声明</a></label>
+                <input type = "checkbox" name = "agree" required><br>
+                <label for = "sex">性别：</label>
+                <select name = "sex" id = "sex">
+                    <option>男</option>
+                    <option>女</option>
+                </select>
+                &nbsp;&nbsp;&nbsp;
+                <input type = "submit" name = "conquer" value = "登录" class = "button_account">
+            </form>
+            <form>
+                &nbsp;
+                <input type = "submit" name = "new" value = "注册" class = "button_new">
+            </form>
+            <br>
+            <img src = "D:\360极速浏览器下载\9555-hzfeken8016327.jpg">
+        </table>
+    </div>
+</body>
+</html>
